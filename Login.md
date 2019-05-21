@@ -42,8 +42,8 @@ Content-Type : application/json
     "status": "CREATED",
     "message": "로그인 성공",
     "data": {
-"token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJGQU1GQU0iLCJ1c2VyX2lkeCI6MX0.Xtx9V21WOrpU6N4uwyRxEaCXPGJYPYgDPa3Agt2250E"
-}
+           "token": "token_value"
+           }
 }
 
 ```
