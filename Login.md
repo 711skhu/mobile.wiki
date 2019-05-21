@@ -38,7 +38,7 @@ Content-Type : application/json
 {
     "status": 201,
     "message": "로그인 성공",
-    "data": "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJGQU1GQU0iLCJ1c2VyX2lkeCI6MX0.Xtx9V21WOrpU6N4uwyRxEaCXPGJYPYgDPa3Agt2250E"
+    "data": {"token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJGQU1GQU0iLCJ1c2VyX2lkeCI6MX0.Xtx9V21WOrpU6N4uwyRxEaCXPGJYPYgDPa3Agt2250E"}
 }
 
 ```
@@ -49,7 +49,7 @@ Content-Type : application/json
 {
     "status": 412,
     "message": "아이디 혹은 비밀번호를 입력해주세요.",
-    "data":null
+    "data": null
 }
 ```
 
@@ -59,7 +59,7 @@ Content-Type : application/json
 {
     "status": 412,
     "message": "id 에 해당하는 사용자 아이디가 없습니다.",
-    "data":null
+    "data": null
 }
 ```
 
@@ -69,7 +69,7 @@ Content-Type : application/json
 {
     "status": 403,
     "message": "비밀번호가 다릅니다.",
-    "data":null
+    "data": null
 }
 ```
 
@@ -146,6 +146,6 @@ Content-Type : application/json
 {
     "status": 403,
     "message": "로그인 실패. 계정 정보 확인 바랍니다.",
-    "data":null
+    "data": null
 }
 ```
