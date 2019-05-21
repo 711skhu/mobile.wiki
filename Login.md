@@ -42,8 +42,8 @@ Content-Type : application/json
     "status": "CREATED",
     "message": "로그인 성공",
     "data": {
-           "token": "token_value"
-           }
+        "token": "token_value"
+     }
 }
 
 ```
