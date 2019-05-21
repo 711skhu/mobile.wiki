@@ -1,0 +1,74 @@
+## 로그인
+
+| 메소드 | 경로   | 설명   |
+| ------ | ------ | ------ |
+| POST   | /student/login | 로그인 |
+
+
+
+### 요청헤더
+
+```http
+Content-Type : application/json
+```
+
+### 요청 바디 
+
+```json
+{
+    "username": "id",
+    "password": "pw"
+}
+```
+
+##### Parameters
+
+| 필드   | 타입   | 필수여부 | 설명     |
+| ------ | ------ | -------- | -------- |
+| username| String | Required | 아이디   |
+| password| String | Required | 비밀번호 |
+
+
+
+### 응답 바디 
+
+#### 로그인 성공
+
+```json
+{
+    "status": 201,
+    "message": "로그인 성공",
+    "data": "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJGQU1GQU0iLCJ1c2VyX2lkeCI6MX0.Xtx9V21WOrpU6N4uwyRxEaCXPGJYPYgDPa3Agt2250E"
+}
+
+```
+
+#### 아이디/비밀번호 미입력
+
+```json
+{
+    "status": 412,
+    "message": "아이디 혹은 비밀번호를 입력해주세요.",
+    "data":null
+}
+```
+
+#### 존재하지 않는 아이디
+
+```json
+{
+    "status": 412,
+    "message": "id 에 해당하는 사용자 아이디가 없습니다.",
+    "data":null
+}
+```
+
+#### 비밀번호 불일치
+
+```json
+{
+    "status": 403,
+    "message": "비밀번호가 다릅니다.",
+    "data":null
+}
+```
