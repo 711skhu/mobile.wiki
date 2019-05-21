@@ -86,7 +86,7 @@ Content-Type : application/json
 
 | 메소드 | 경로   | 설명   |
 | ------ | ------ | ------ |
-| POST   | /user/login | 로그인 |
+| POST   | /user/login | 종합정보시스템(forest) 로그인 |
 
 
 
