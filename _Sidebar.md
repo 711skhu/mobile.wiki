@@ -6,7 +6,7 @@
 
 [Login](https://github.com/711skhu/mobile/wiki/Login)
 
-[Rent](https://github.com/711skhu/mobile/wiki/Rent)
+
 
 ***
 
