@@ -4,7 +4,8 @@
 [URI](https://github.com/711skhu/mobile/wiki/URI)
 ***
 
-[Login](https://github.com/711skhu/mobile/wiki/Login)
+[User_Login](https://github.com/711skhu/mobile/wiki/User_Login)
+[User_Rental](https://github.com/711skhu/mobile/wiki/User_Rental)
 
 
 
