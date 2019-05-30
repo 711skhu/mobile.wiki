@@ -1,9 +1,11 @@
-# Login
+# User_Login
 
-## 로그인
 
-| 메소드 | 경로   | 설명   |
-| ------ | ------ | ------ |
+
+## 어플 내 로그인
+
+| 메소드 | 경로           | 설명   |
+| ------ | -------------- | ------ |
 | POST   | /student/login | 로그인 |
 
 
@@ -25,10 +27,10 @@ Content-Type : application/json
 
 ##### Parameters
 
-| 필드   | 타입   | 필수여부 | 설명     |
-| ------ | ------ | -------- | -------- |
-| username| String | Required | 아이디   |
-| password| String | Required | 비밀번호 |
+| 필드     | 타입   | 필수여부 | 설명     |
+| -------- | ------ | -------- | -------- |
+| username | String | Required | 아이디   |
+| password | String | Required | 비밀번호 |
 
 
 
@@ -82,10 +84,13 @@ Content-Type : application/json
 ```
 
 
+
+
+
 ## 종합정보시스템(forest) 로그인
 
-| 메소드 | 경로   | 설명   |
-| ------ | ------ | ------ |
+| 메소드 | 경로        | 설명                          |
+| ------ | ----------- | ----------------------------- |
 | POST   | /user/login | 종합정보시스템(forest) 로그인 |
 
 
@@ -108,10 +113,10 @@ Authorization: token
 
 ##### Parameters
 
-| 필드   | 타입   | 필수여부 | 설명     |
-| ------ | ------ | -------- | -------- |
-| studentNumber| String | Required | 아이디   |
-| password| String | Required | 비밀번호 |
+| 필드          | 타입   | 필수여부 | 설명     |
+| ------------- | ------ | -------- | -------- |
+| studentNumber | String | Required | 아이디   |
+| password      | String | Required | 비밀번호 |
 
 
 
