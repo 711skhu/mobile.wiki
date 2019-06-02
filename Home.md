@@ -10,7 +10,7 @@
   * [**User_Rental**](https://github.com/711skhu/mobile/wiki/User_Rental)
 
 * Rental
-
+  * [**Rent_ClassroomRent**](https://github.com/711skhu/mobile/wiki/Rent_ClassroomRent)
 
 ***
 
