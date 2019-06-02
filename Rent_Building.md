@@ -1,4 +1,4 @@
-# **Rent_ClassroomRent**
+# **Rent_Building**
 
 ## 건물 선택 후 강의실 리스트 출력
 
