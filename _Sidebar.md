@@ -11,8 +11,10 @@
 
 
 ***
-[Rent_ClassroomRent](https://github.com/711skhu/mobile/wiki/Rent_ClassroomRent)
+[Rent_Building](https://github.com/711skhu/mobile/wiki/Rent_Building)
 
+
+[Rent_Classroom](https://github.com/711skhu/mobile/wiki/Rent_Classroom)
 
 
 
