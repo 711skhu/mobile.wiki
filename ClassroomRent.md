@@ -26,3 +26,19 @@ Content-Type : application/json
 | 필드     | 타입   | 필수여부 | 설명     |
 | -------- | ------ | -------- | -------- |
 | buildingNumber | int | Required | 건물 번호   |
+
+### 응답 바디 
+
+#### 건물 선택 성공
+
+```json
+{
+    "code": 201,
+    "status": "CREATED",
+    "message": "빌딩 클릭 성공",
+    "data": {
+        "token": "token_value"
+     }
+}
+
+```
