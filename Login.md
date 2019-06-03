@@ -165,3 +165,14 @@ Authorization: token
 }
 ```
 
+#### 대여 페이지 연결 실패
+
+```json
+{
+    "code": 404,
+    "status": "NOT_FOUND",
+    "message": "대여 페이지 연결 실패",
+    "data": null
+}
+```
+
