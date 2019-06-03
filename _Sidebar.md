@@ -8,7 +8,7 @@
 
 [Login](https://github.com/711skhu/mobile/wiki/Login)
 
-[RentalList](https://github.com/711skhu/mobile/wiki/RentalList)
+[Rental List](https://github.com/711skhu/mobile/wiki/Rental-List)
 
 
 
