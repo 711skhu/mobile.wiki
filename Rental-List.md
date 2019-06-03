@@ -55,13 +55,27 @@ Authorization: token
 
 ```
 
+##### Parameters
+
+| 필드        | 타입      | 설명           |
+| ----------- | --------- | -------------- |
+| idx         | int       | 인덱스         |
+| startTime   | int       | 대여 시작 시각 |
+| endTime     | int       | 대여 종료 시각 |
+| rentalDate  | LocalDate | 대여 일자      |
+| rentalState | String    | 대여 현황      |
+| lectureCode | String    | 강의실 번호    |
+| cancel      | Boolean   | 취소 가능 여부 |
+
+
+
 #### 인증되지 않은 사용자
 
 ```json
 {
-    "code": 401,
-    "status": "Unauthorized",
-    "message": "인증되지 않은 사용자입니다.",
+    "code": 500,
+    "status": "Internal Server Error",
+    "message": "내부 오류",
     "data": null
 }
 ```
@@ -70,11 +84,10 @@ Authorization: token
 
 ```json
 {
-    "code": 403,
-    "status": "FORBIDDEN",
+    "code": 412,
+    "status": "PRECONDITION_FAILED",
     "message": "잘못된 접근 입니다.",
     "data": null
 }
 ```
 
-#### 
