@@ -13,6 +13,9 @@
 
 
 ***
+
+### Rental
+
 [Rent_Building](https://github.com/711skhu/mobile/wiki/Rent_Building)
 
 
