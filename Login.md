@@ -1,4 +1,4 @@
-# User_Login
+# Login
 
 
 
@@ -47,15 +47,14 @@ Content-Type : application/json
         "token": "token_value"
      }
 }
-
 ```
 
 #### 아이디/비밀번호 미입력
 
 ```json
 {
-    "code": 412,
-    "status": "PRECONDITION_FAILED",
+    "code": 400,
+    "status": "BAD_REQUEST",
     "message": "아이디 혹은 비밀번호를 입력해주세요.",
     "data": null
 }
@@ -65,9 +64,9 @@ Content-Type : application/json
 
 ```json
 {
-    "code": 412,
-    "status": "PRECONDITION_FAILED",
-    "message": "id 에 해당하는 사용자 아이디가 없습니다.",
+    "code": 404,
+    "status": "NOT_FOUND",
+    "message": "id 에 해당하는 유저가 없습니다.",
     "data": null
 }
 ```
@@ -78,7 +77,7 @@ Content-Type : application/json
 {
     "code": 403,
     "status": "FORBIDDEN",
-    "message": "비밀번호가 다릅니다.",
+    "message": "패스워드가 맞지 않습니다.",
     "data": null
 }
 ```
@@ -131,16 +130,15 @@ Authorization: token
     "message": "로그인 성공",
     "data": null
 }
-
 ```
 
 #### 인증되지 않은 사용자
 
 ```json
 {
-    "code": 401,
-    "status": "Unauthorized",
-    "message": "인증되지 않은 사용자입니다.",
+    "code": 500,
+    "status": "Internal Server Error",
+    "message": "내부 오류",
     "data": null
 }
 ```
@@ -149,8 +147,8 @@ Authorization: token
 
 ```json
 {
-    "code": 412,
-    "status": "PRECONDITION_FAILED",
+    "code": 400,
+    "status": "BAD_REQUEST",
     "message": "아이디 혹은 비밀번호를 입력해주세요.",
     "data": null
 }
@@ -160,9 +158,10 @@ Authorization: token
 
 ```json
 {
-    "code": 403,
-    "status": "FORBIDDEN",
+    "code": 404,
+    "status": "NOT_FOUND",
     "message": "로그인 실패. 계정 정보 확인 바랍니다.",
     "data": null
 }
 ```
+
