@@ -49,6 +49,14 @@ Content-Type : application/json
 }
 ```
 
+##### Parameters
+
+| 필드  | 타입   | 설명 |
+| ----- | ------ | ---- |
+| token | String | 토큰 |
+
+
+
 #### 아이디/비밀번호 미입력
 
 ```json
