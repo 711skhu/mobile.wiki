@@ -57,15 +57,15 @@ Authorization: token
 
 ##### Parameters
 
-| 필드        | 타입      | 설명           |
-| ----------- | --------- | -------------- |
-| idx         | int       | 인덱스         |
-| startTime   | int       | 대여 시작 시각 |
-| endTime     | int       | 대여 종료 시각 |
-| rentalDate  | LocalDate | 대여 일자      |
-| rentalState | String    | 대여 현황      |
-| lectureCode | String    | 강의실 번호    |
-| cancel      | Boolean   | 취소 가능 여부 |
+| 필드        | 타입      | 설명                                             |
+| ----------- | --------- | ------------------------------------------------ |
+| idx         | int       | 인덱스                                           |
+| startTime   | int       | 대여 시작 시각                                   |
+| endTime     | int       | 대여 종료 시각                                   |
+| rentalDate  | LocalDate | 대여 일자                                        |
+| rentalState | String    | 대여 현황                                        |
+| lectureCode | String    | 강의실 번호                                      |
+| cancel      | Boolean   | 취소 가능 여부<br />- true: 가능 / false: 불가능 |
 
 
 
