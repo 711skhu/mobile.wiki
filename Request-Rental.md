@@ -21,11 +21,11 @@ Authorization: token
 
 ```json
 {
-	"startTime": "09",
-	"endTime": "10",
-	"reason": "프로젝트팀 회의",
-	"peopleList": "송지은 외 3명",
-	"phoneNumber": "010-0000-0000"
+    "startTime": "09",
+    "endTime": "10",
+    "reason": "프로젝트팀 회의",
+    "peopleList": "송지은 외 3명",
+    "phoneNumber": "010-0000-0000"
 }
 ```
 
