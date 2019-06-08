@@ -2,7 +2,7 @@
 
 
 
-## User_Login
+## Login
 
 | 메소드 | 경로           | 설명                          |
 | ------ | -------------- | ----------------------------- |
@@ -21,6 +21,9 @@
 
 ## Rental
 
-| 메소드 | 경로                                   | 설명                     |
-| ------ | -------------------------------------- | ------------------------ |
-| GET    | /buildings/{buildingNumber}/classrooms | 건물 별 강의실 목록 조회 |
+| 메소드 | 경로                                                  | 설명                        |
+| ------ | ----------------------------------------------------- | --------------------------- |
+| GET    | /buildings/{buildingNumber}/classrooms                | 건물별 강의실 목록 조회     |
+| GET    | /classrooms/{classroomNumber}/{rentalDate}/rentalList | 강의실별 대여현황 목록 조회 |
+| POST   | /requestRental                                        | 대여 신청                   |
+
