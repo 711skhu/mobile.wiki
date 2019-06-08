@@ -80,6 +80,17 @@ Authorization: token
 }
 ```
 
+##### Parameters
+
+| 필드          | 타입   | 설명                                                         |
+| ------------- | ------ | ------------------------------------------------------------ |
+| classroomName | String | 강의실 코드                                                  |
+| people        | int    | 인원 수                                                      |
+| detailType    | String | 특이사항<br />- PROJECTOR: 빔프로젝터<br />- COMPUTER: 컴퓨터<br />- BOTH: 빔프로젝터, 컴퓨터<br />- NULL: 해당사항 없음 |
+| roomType      | String | 비고<br />- SPECIAL: 특수 강의실<br />- SMALL: 소형 강의실<br />- MIDDLE: 중형 강의실<br />- BIG: 대형 강의실 |
+
+
+
 #### 인증되지 않은 사용자
 
 ```json
