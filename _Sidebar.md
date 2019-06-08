@@ -8,7 +8,7 @@
 
 [Login](https://github.com/711skhu/mobile/wiki/Login)
 
-[Rental List](https://github.com/711skhu/mobile/wiki/Rental-List)
+[User Rental List](https://github.com/711skhu/mobile/wiki/User-Rental-List)
 
 
 
@@ -16,10 +16,10 @@
 
 #### Rental
 
-[Rent_Building](https://github.com/711skhu/mobile/wiki/Rent_Building)
+[Classroom List](https://github.com/711skhu/mobile/wiki/Classroom-List)
 
 
-[Rent_Classroom](https://github.com/711skhu/mobile/wiki/Rent_Classroom)
+[Rental List](https://github.com/711skhu/mobile/wiki/Rental-List)
 
 
 
