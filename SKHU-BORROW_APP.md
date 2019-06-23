@@ -1,4 +1,4 @@
-# APP
+# 스쿠바로_APP 기능
 
 
 
@@ -206,6 +206,61 @@ Content-Type : application/json
     "code": 401,
     "status": "UNAUTHORIZED",
     "message": "비밀번호가 다릅니다.",
+    "data": null
+}
+```
+
+
+
+## 개인정보 조회
+
+| 메소드 | 경로          | 설명          |
+| ------ | ------------- | ------------- |
+| GET    | /students/own | 개인정보 조회 |
+
+
+
+### 요청헤더
+
+```http
+Content-Type : application/json
+Authorization: token
+```
+
+### 응답 바디 
+
+#### 개인정보 조회 성공
+
+```json
+{
+    "code": 200,
+    "status": "OK",
+    "message": "개인정보 조회 성공",
+    "data": {
+        "name": "송지은",
+        "username": "201532020",
+        "email": "201532020@skhu.ac.kr"
+    }
+}
+```
+
+##### Parameters
+
+| 필드     | 타입   | 설명   |
+| -------- | ------ | ------ |
+| name     | String | 이름   |
+| username | String | 아이디 |
+| email    | String | 이메일 |
+
+
+
+#### 존재하지 않는 아이디
+
+```json
+{
+    "code": 404,
+    "status": "NOT_FOUND",
+    "message": "id 에 해당하는 유저가 없습니다.",
     "data": null
 }
 ```
