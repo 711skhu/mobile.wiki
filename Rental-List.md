@@ -96,17 +96,6 @@ Authorization: token
 
 
 
-#### 인증되지 않은 사용자
-
-```json
-{
-    "code": 500,
-    "status": "Internal Server Error",
-    "message": "내부 오류",
-    "data": null
-}
-```
-
 #### 잘못된 접근
 
 ```json
@@ -151,3 +140,37 @@ Authorization: token
 }
 ```
 
+#### 토큰 정보 미입력
+
+```json
+{
+    "code": 401,
+    "status": "Unauthorized",
+    "message": "Access is denied",
+    "data": null
+}
+```
+
+#### 잘못된 토큰
+
+```json
+{
+    "timestamp": "2019-06-23T09:19:58.493+0000",
+    "status": 401,
+    "error": "Unauthorized",
+    "message": "INVALID",
+    "path": "/classrooms/{classroomNumber}/{rentalDate}/rentalList"
+}
+```
+
+#### 만료된 토큰
+
+```json
+{
+    "timestamp": "2019-06-23T09:20:46.653+0000",
+    "status": 401,
+    "error": "Unauthorized",
+    "message": "EXPIRED",
+    "path": "/classrooms/{classroomNumber}/{rentalDate}/rentalList"
+}
+```
