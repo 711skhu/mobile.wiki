@@ -21,11 +21,11 @@ Authorization: token
 
 ```json
 {
-    "startTime": "09",
-    "endTime": "10",
-    "reason": "프로젝트팀 회의",
-    "peopleList": "송지은 외 3명",
-    "phoneNumber": "010-0000-0000"
+	"startTime": "09",
+	"endTime": "10",
+	"reason": "프로젝트팀 회의",
+	"peopleList": "송지은 외 3명",
+	"phoneNumber": "010-0000-0000"
 }
 ```
 
@@ -50,17 +50,6 @@ Authorization: token
     "code": 200,
     "status": "OK",
     "message": "대여 신청 성공",
-    "data": null
-}
-```
-
-#### 인증되지 않은 사용자
-
-```json
-{
-    "code": 500,
-    "status": "Internal Server Error",
-    "message": "내부 오류",
     "data": null
 }
 ```
@@ -120,3 +109,37 @@ Authorization: token
 }
 ```
 
+#### 토큰 정보 미입력
+
+```json
+{
+    "code": 401,
+    "status": "Unauthorized",
+    "message": "Access is denied",
+    "data": null
+}
+```
+
+#### 잘못된 토큰
+
+```json
+{
+    "timestamp": "2019-06-23T09:19:58.493+0000",
+    "status": 401,
+    "error": "Unauthorized",
+    "message": "INVALID",
+    "path": "/requestRental"
+}
+```
+
+#### 만료된 토큰
+
+```json
+{
+    "timestamp": "2019-06-23T09:20:46.653+0000",
+    "status": 401,
+    "error": "Unauthorized",
+    "message": "EXPIRED",
+    "path": "/requestRental"
+}
+```
