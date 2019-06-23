@@ -210,6 +210,18 @@ Content-Type : application/json
 }
 ```
 
+#### 잘못된 토큰
+
+```json
+{
+    "timestamp": "2019-06-23T09:19:58.493+0000",
+    "status": 401,
+    "error": "Unauthorized",
+    "message": "INVALID",
+    "path": "/student/auth/token"
+}
+```
+
 
 
 ## 개인정보 조회
