@@ -2,7 +2,9 @@
 
 
 
-## SKHU BORROW_APP
+## User
+
+### SKHU BORROW_APP
 
 | 메소드 | 경로                 | 설명          |
 | ------ | -------------------- | ------------- |
@@ -11,9 +13,7 @@
 | POST   | /student/auth/token  | 토큰 재발급   |
 | GET    | /students/own        | 개인정보 조회 |
 
-
-
-## User
+### SKHU BORROW_FOREST
 
 | 메소드 | 경로             | 설명                          |
 | ------ | ---------------- | ----------------------------- |
