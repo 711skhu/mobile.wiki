@@ -1,71 +1,4 @@
-# 스쿠바로_APP 기능
-
-
-
-## 토큰 재발급
-
-| 메소드 | 경로                | 설명        |
-| ------ | ------------------- | ----------- |
-| POST   | /student/auth/token | 토큰 재발급 |
-
-
-
-### 요청헤더
-
-```http
-Content-Type : application/json
-```
-
-### 요청 바디 
-
-```json
-{
-    "refreshToken": "refreshToken_value"
-}
-```
-
-##### Parameters
-
-| 필드         | 타입   | 필수여부 | 설명            |
-| ------------ | ------ | -------- | --------------- |
-| refreshToken | String | Required | 리프레시 토큰값 |
-
-
-
-### 응답 바디 
-
-#### 토큰 재발급 성공
-
-```json
-{
-    "code": 201,
-    "status": "Created",
-    "message": "토큰 재발급 완료",
-    "data": {
-        "token": "token_value"
-    }
-}
-```
-
-##### Parameters
-
-| 필드  | 타입   | 설명   |
-| ----- | ------ | ------ |
-| token | String | 토큰값 |
-
-
-
-#### 리프레시 토큰이 아닌 경우
-
-```json
-{
-    "timestamp": "2019-06-23T08:50:26.865+0000",
-    "status": 400,
-    "error": "Bad Request",
-    "message": "리프레시 토큰이 아닙니다.",
-    "path": "/student/auth/token"
-}
-```
+# 스쿠바로_APP 내 기능
 
 
 
@@ -207,6 +140,73 @@ Content-Type : application/json
     "status": "UNAUTHORIZED",
     "message": "비밀번호가 다릅니다.",
     "data": null
+}
+```
+
+
+
+## 토큰 재발급
+
+| 메소드 | 경로                | 설명        |
+| ------ | ------------------- | ----------- |
+| POST   | /student/auth/token | 토큰 재발급 |
+
+
+
+### 요청헤더
+
+```http
+Content-Type : application/json
+```
+
+### 요청 바디 
+
+```json
+{
+    "refreshToken": "refreshToken_value"
+}
+```
+
+##### Parameters
+
+| 필드         | 타입   | 필수여부 | 설명            |
+| ------------ | ------ | -------- | --------------- |
+| refreshToken | String | Required | 리프레시 토큰값 |
+
+
+
+### 응답 바디 
+
+#### 토큰 재발급 성공
+
+```json
+{
+    "code": 201,
+    "status": "Created",
+    "message": "토큰 재발급 완료",
+    "data": {
+        "token": "token_value"
+    }
+}
+```
+
+##### Parameters
+
+| 필드  | 타입   | 설명   |
+| ----- | ------ | ------ |
+| token | String | 토큰값 |
+
+
+
+#### 리프레시 토큰이 아닌 경우
+
+```json
+{
+    "timestamp": "2019-06-23T08:50:26.865+0000",
+    "status": 400,
+    "error": "Bad Request",
+    "message": "리프레시 토큰이 아닙니다.",
+    "path": "/student/auth/token"
 }
 ```
 
