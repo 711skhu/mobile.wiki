@@ -6,9 +6,8 @@
 ### 711SKHU_MOBILE Service API
 
 * User
-  * [**SKHU-BORROW_APP**](https://github.com/711skhu/mobile/wiki/SKHU-BORROW_APP)
-  * [**Forest_Login**](https://github.com/711skhu/mobile/wiki/Forest_Login)
-  * [**User Rental List**](https://github.com/711skhu/mobile/wiki/User-Rental-List)
+  * [**SKHU BORROW_APP**](https://github.com/711skhu/mobile/wiki/SKHU-BORROW_APP)
+  * [**SKHU BORROW_FOREST**](https://github.com/711skhu/mobile/wiki/SKHU-BORROW_FOREST)
 
 * Rental
   * [**Classroom List**](https://github.com/711skhu/mobile/wiki/Classroom-List)
