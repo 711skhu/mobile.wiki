@@ -2,11 +2,21 @@
 
 
 
+## SKHU BORROW_APP
+
+| 메소드 | 경로                 | 설명          |
+| ------ | -------------------- | ------------- |
+| POST   | /student/auth/signUp | 회원가입      |
+| POST   | /student/auth/login  | 로그인        |
+| POST   | /student/auth/token  | 토큰 재발급   |
+| GET    | /students/own        | 개인정보 조회 |
+
+
+
 ## User
 
 | 메소드 | 경로             | 설명                          |
 | ------ | ---------------- | ----------------------------- |
-| POST   | /student/login   | 어플 내 로그인                |
 | POST   | /user/login      | 종합정보시스템(forest) 로그인 |
 | GET    | /user/rentalList | 사용자 대여 목록 조회         |
 
