@@ -82,7 +82,7 @@ Content-Type : application/json
 
 ```json
 {
-	"username": "201532020",
+    "username": "201532020",
     "password": "s201532020"
 }
 ```
