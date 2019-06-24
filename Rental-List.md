@@ -13,7 +13,7 @@
 | 필드            | 타입   | 필수여부 | 설명                              |
 | --------------- | ------ | -------- | --------------------------------- |
 | classroomNumber | String | Required | 강의실 코드                       |
-| rentalDate      | String | Required | 대여 날짜<br />- 형식: yyyy-dd-mm |
+| rentalDate      | String | Required | 대여 날짜<br />- 형식: yyyy-MM-dd |
 
 
 
