@@ -96,11 +96,10 @@ Authorization: token
 
 ```json
 {
-    "timestamp": "2019-06-23T09:19:58.493+0000",
-    "status": 401,
-    "error": "Unauthorized",
+    "code": 400,
+    "status": "Bad Request",
     "message": "INVALID",
-    "path": "/user/login"
+    "data": null
 }
 ```
 
@@ -108,11 +107,10 @@ Authorization: token
 
 ```json
 {
-    "timestamp": "2019-06-23T09:20:46.653+0000",
-    "status": 401,
-    "error": "Unauthorized",
+    "code": 401,
+    "status": "Unauthorized",
     "message": "EXPIRED",
-    "path": "/user/login"
+    "data": null
 }
 ```
 
@@ -211,11 +209,10 @@ Authorization: token
 
 ```json
 {
-    "timestamp": "2019-06-23T09:19:58.493+0000",
-    "status": 401,
-    "error": "Unauthorized",
+    "code": 400,
+    "status": "Bad Request",
     "message": "INVALID",
-    "path": "/user/rentalList"
+    "data": null
 }
 ```
 
@@ -223,11 +220,10 @@ Authorization: token
 
 ```json
 {
-    "timestamp": "2019-06-23T09:20:46.653+0000",
-    "status": 401,
-    "error": "Unauthorized",
+    "code": 401,
+    "status": "Unauthorized",
     "message": "EXPIRED",
-    "path": "/user/rentalList"
+    "data": null
 }
 ```
 
