@@ -202,11 +202,10 @@ Content-Type : application/json
 
 ```json
 {
-    "timestamp": "2019-06-23T08:50:26.865+0000",
-    "status": 400,
-    "error": "Bad Request",
+    "code": 400,
+    "status": "Bad Request",
     "message": "리프레시 토큰이 아닙니다.",
-    "path": "/student/auth/token"
+    "data": null
 }
 ```
 
@@ -214,11 +213,10 @@ Content-Type : application/json
 
 ```json
 {
-    "timestamp": "2019-06-23T09:19:58.493+0000",
-    "status": 401,
-    "error": "Unauthorized",
+    "code": 400,
+    "status": "Bad Request",
     "message": "INVALID",
-    "path": "/student/auth/token"
+    "data": null
 }
 ```
 
