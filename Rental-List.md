@@ -1,58 +1,100 @@
-# Request Rental
+# Rental List
 
 
 
-## 대여 신청
+## 대여현황 목록 조회
 
-| 메소드 | 경로           | 설명      |
-| ------ | -------------- | --------- |
-| POST   | /requestRental | 대여 신청 |
+| 메소드 | 경로                                                  | 설명                              |
+| ------ | ----------------------------------------------------- | --------------------------------- |
+| GET    | /classrooms/{classroomNumber}/{rentalDate}/rentalList | 강의실별 대여현황 <br />목록 조회 |
+
+##### Parameters
+
+| 필드            | 타입   | 필수여부 | 설명                              |
+| --------------- | ------ | -------- | --------------------------------- |
+| classroomNumber | String | Required | 강의실 코드                       |
+| rentalDate      | String | Required | 대여 날짜<br />- 형식: yyyy-MM-dd |
 
 
 
 ### 요청헤더
 
 ```http
-Content-Type : application/json
 Authorization: token
 ```
-
-### 요청 바디 
-
-```json
-{
-	"startTime": "09",
-	"endTime": "10",
-	"reason": "프로젝트팀 회의",
-	"peopleList": "송지은 외 3명",
-	"phoneNumber": "010-0000-0000"
-}
-```
-
-##### Parameters
-
-| 필드        | 타입   | 필수여부 | 설명                                                         |
-| ----------- | ------ | -------- | ------------------------------------------------------------ |
-| startTime   | String | Required | 대여 시작 시각<br />- 형식: 00 ~ 24<br />- 9:00~의 경우: 09  |
-| endTime     | String | Required | 대여 종료 시각<br />- 형식: 00 ~ 24<br />- ~10:59의 경우: 10 |
-| reason      | String | Required | 대여 사유<br />- 6글자 이상                                  |
-| peopleList  | String | Required | 대여 인원 목록                                               |
-| phoneNumber | String | Required | 신청자 연락처                                                |
 
 
 
 ### 응답 바디 
 
-#### 대여 신청 성공
+#### 대여현황 목록 조회 성공
 
 ```json
 {
     "code": 200,
     "status": "OK",
-    "message": "대여 신청 성공",
-    "data": null
+    "message": "대여현황 목록 조회 성공",
+    "data": [
+        {
+            "idx": 1,
+            "rentalState": "승인",
+            "rentalDate": {
+                "startTime": 10,
+                "endTime": 12,
+                "rentalDate": "2019-06-10"
+            }
+        },
+        {
+            "idx": 2,
+            "rentalState": "승인",
+            "rentalDate": {
+                "startTime": 13,
+                "endTime": 15,
+                "rentalDate": "2019-06-10"
+            }
+        },
+        {
+            "idx": 3,
+            "rentalState": "승인",
+            "rentalDate": {
+                "startTime": 15,
+                "endTime": 17,
+                "rentalDate": "2019-06-10"
+            }
+        },
+        {
+            "idx": 4,
+            "rentalState": "승인",
+            "rentalDate": {
+                "startTime": 16,
+                "endTime": 18,
+                "rentalDate": "2019-06-10"
+            }
+        },
+        {
+            "idx": 5,
+            "rentalState": "승인",
+            "rentalDate": {
+                "startTime": 18,
+                "endTime": 19,
+                "rentalDate": "2019-06-10"
+            }
+        }
+    ]
 }
 ```
+
+##### Parameters
+
+| 필드        | 타입   | 설명                                    |
+| ----------- | ------ | --------------------------------------- |
+| idx         | int    | 인덱스                                  |
+| rentalState | String | 대여 상태                               |
+| startTime   | int    | 대여 시작 시각<br />- 18:00~의 경우: 18 |
+| endTime     | int    | 대여 종료 시각<br />- ~18:59의 경우: 19 |
+| rentalDate  | String | 대여 날짜                               |
+
+
 
 #### 잘못된 접근
 
@@ -65,46 +107,35 @@ Authorization: token
 }
 ```
 
-#### 잘못된 신청 시간
+#### 잘못된 날짜 형식
 
 ```json
 {
     "code": 400,
     "status": "Bad Request",
-    "message": "시작시각은 종료시각 보다 이전일 수 없습니다.",
+    "message": "잘못된 날짜 형식 입니다.",
     "data": null
 }
 ```
 
-#### 이미 대여중인 시간
+#### 존재하지 않는 강의실
 
 ```json
 {
     "code": 400,
     "status": "Bad Request",
-    "message": "이미 대여중인 시간 입니다.",
+    "message": "존재하지 않는 강의실 입니다.",
     "data": null
 }
 ```
 
-#### 대여 사유 6글자 미만
+#### 건물 불일치
 
 ```json
 {
     "code": 400,
     "status": "Bad Request",
-    "message": "대여사유를 6글자 이상 입력해 주세요.",
-    "data": null
-}
-```
-
-#### 신청자 연락처 미입력
-
-```json
-{
-    "code": 400,
-    "status": "Bad Request",
-    "message": "신청자 연락처를 입력 하세요.",
+    "message": "건물이 일치하지 않는 강의실 입니다.",
     "data": null
 }
 ```
