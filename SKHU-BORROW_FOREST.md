@@ -227,3 +227,78 @@ Authorization: token
 }
 ```
 
+
+
+## 사용자 대여 목록 삭제
+
+| 메소드 | 경로               | 설명                  |
+| ------ | ------------------ | --------------------- |
+| DELETE | /user/rental/{idx} | 사용자 대여 목록 삭제 |
+
+
+
+### 요청헤더
+
+```http
+Authorization: token
+```
+
+
+
+### 응답 바디 
+
+#### 삭제 성공
+
+```json
+{
+    "code": 200,
+    "status": "OK",
+    "message": "사용자 대여 목록 삭제 성공",
+    "data": null
+}
+```
+
+#### 잘못된 접근
+
+```json
+{
+    "code": 412,
+    "status": "PRECONDITION_FAILED",
+    "message": "잘못된 접근 입니다.",
+    "data": null
+}
+```
+
+#### 토큰 정보 미입력
+
+```json
+{
+    "code": 401,
+    "status": "Unauthorized",
+    "message": "Access is denied",
+    "data": null
+}
+```
+
+#### 잘못된 토큰
+
+```json
+{
+    "code": 400,
+    "status": "Bad Request",
+    "message": "INVALID",
+    "data": null
+}
+```
+
+#### 만료된 토큰
+
+```json
+{
+    "code": 401,
+    "status": "Unauthorized",
+    "message": "EXPIRED",
+    "data": null
+}
+```
+
