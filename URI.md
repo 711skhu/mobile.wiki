@@ -15,10 +15,11 @@
 
 ### SKHU BORROW_FOREST
 
-| 메소드 | 경로             | 설명                          |
-| ------ | ---------------- | ----------------------------- |
-| POST   | /user/login      | 종합정보시스템(forest) 로그인 |
-| GET    | /user/rentalList | 사용자 대여 목록 조회         |
+| 메소드 | 경로               | 설명                          |
+| ------ | ------------------ | ----------------------------- |
+| POST   | /user/login        | 종합정보시스템(forest) 로그인 |
+| GET    | /user/rentalList   | 사용자 대여 목록 조회         |
+| DELETE | /user/rental/{idx} | 사용자 대여 목록 삭제         |
 
 
 
