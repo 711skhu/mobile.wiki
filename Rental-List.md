@@ -129,17 +129,6 @@ Authorization: token
 }
 ```
 
-#### 건물 불일치
-
-```json
-{
-    "code": 400,
-    "status": "Bad Request",
-    "message": "건물이 일치하지 않는 강의실 입니다.",
-    "data": null
-}
-```
-
 #### 토큰 정보 미입력
 
 ```json
