@@ -1,4 +1,4 @@
-# 711SKHU_MOBILE URI
+# 스쿠바로_MOBILE URI
 
 
 
