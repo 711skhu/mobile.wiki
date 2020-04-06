@@ -1,9 +1,9 @@
-# 711SKHU_MOBILE
+# 스쿠바로_MOBILE
 
 ***
-### 711SKHU_MOBILE Service [URI](https://github.com/711skhu/mobile/wiki/URI)
+### 스쿠바로_MOBILE Service [URI](https://github.com/711skhu/mobile/wiki/URI)
 ***
-### 711SKHU_MOBILE Service API
+### 스쿠바로_MOBILE Service API
 
 * User
   * [**SKHU BORROW_APP**](https://github.com/711skhu/mobile/wiki/SKHU-BORROW_APP)
